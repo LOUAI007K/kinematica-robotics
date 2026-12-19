@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none" role="img" aria-label="Technical placeholder schematic for Eurobot 2027 robot platform">
+  <rect width="800" height="500" fill="#0B1220"/>
+  <!-- Subtle technical grid -->
+  <g stroke="#14243A" stroke-width="1">
+    <path d="M0 50H800M0 100H800M0 150H800M0 200H800M0 250H800M0 300H800M0 350H800M0 400H800M0 450H800"/>
+    <path d="M50 0V500M100 0V500M150 0V500M200 0V500M250 0V500M300 0V500M350 0V500M400 0V500M450 0V500M500 0V500M550 0V500M600 0V500M650 0V500M700 0V500M750 0V500"/>
+  </g>
+  <!-- Frame -->
+  <rect x="24" y="24" width="752" height="452" stroke="#00B8D9" stroke-opacity="0.3" stroke-width="1.5"/>
+  <!-- Chassis blueprint -->
+  <g transform="translate(210, 105)">
+    <rect x="60" y="90" width="260" height="140" stroke="#00B8D9" stroke-width="2" fill="#14243A" fill-opacity="0.55"/>
+    <rect x="90" y="115" width="200" height="90" stroke="#E8F0F7" stroke-opacity="0.35" stroke-dasharray="4 4"/>
+    <!-- Wheels / omni modules -->
+    <rect x="36" y="105" width="24" height="44" rx="2" stroke="#E8F0F7" stroke-width="1.5" fill="#0B1220"/>
+    <rect x="36" y="171" width="24" height="44" rx="2" stroke="#E8F0F7" stroke-width="1.5" fill="#0B1220"/>
+    <rect x="320" y="105" width="24" height="44" rx="2" stroke="#E8F0F7" stroke-width="1.5" fill="#0B1220"/>
+    <rect x="320" y="171" width="24" height="44" rx="2" stroke="#E8F0F7" stroke-width="1.5" fill="#0B1220"/>
+    <!-- Sensor mast / LiDAR ring -->
+    <circle cx="190" cy="160" r="28" stroke="#00B8D9" stroke-width="1.8"/>
+    <circle cx="190" cy="160" r="52" stroke="#00B8D9" stroke-opacity="0.35" stroke-dasharray="6 4"/>
+    <circle cx="190" cy="160" r="6" fill="#00B8D9"/>
+    <!-- Kinematic arm -->
+    <path d="M190 90V45L260 20" stroke="#FFFFFF" stroke-width="2.5"/>
+    <circle cx="190" cy="45" r="5" fill="#00B8D9"/>
+    <circle cx="260" cy="20" r="5" fill="#FFFFFF"/>
+    <!-- Dimension lines -->
+    <path d="M60 258H320" stroke="#00B8D9" stroke-opacity="0.5" stroke-width="1"/>
+    <path d="M60 252V264M320 252V264" stroke="#00B8D9" stroke-opacity="0.5" stroke-width="1"/>
+  </g>
+  <!-- Technical corner metadata -->
+  <text x="44" y="54" fill="#00B8D9" font-family="monospace" font-size="12" letter-spacing="1.5">KINEMATICA // CAD_WIREFRAME_PLACEHOLDER</text>
+  <text x="44" y="458" fill="#E8F0F7" fill-opacity="0.65" font-family="monospace" font-size="11">REPLACE WITH ACTUAL ROBOT / LAB PHOTOGRAPH (assets/images/projects/)</text>
+</svg>

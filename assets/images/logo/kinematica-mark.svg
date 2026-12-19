@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="KINEMATICA Logo Mark">
+  <rect x="4" y="4" width="56" height="56" rx="4" stroke="#00B8D9" stroke-width="2" stroke-opacity="0.35"/>
+  <path d="M16 14V50" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="square"/>
+  <path d="M44 14L23 32L44 50" stroke="#00B8D9" stroke-width="3.5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <circle cx="16" cy="14" r="3" fill="#00B8D9"/>
+  <circle cx="16" cy="50" r="3" fill="#00B8D9"/>
+  <circle cx="23" cy="32" r="3.5" fill="#FFFFFF" stroke="#00B8D9" stroke-width="2"/>
+  <circle cx="44" cy="14" r="3" fill="#FFFFFF"/>
+  <circle cx="44" cy="50" r="3" fill="#FFFFFF"/>
+  <path d="M48 32H56M8 32H12" stroke="#00B8D9" stroke-width="1.5" stroke-opacity="0.6"/>
+</svg>

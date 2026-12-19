@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" role="img" aria-label="Team member portrait placeholder">
+  <rect width="240" height="240" fill="#0B1220"/>
+  <g stroke="#14243A" stroke-width="1">
+    <path d="M0 40H240M0 80H240M0 120H240M0 160H240M0 200H240"/>
+    <path d="M40 0V240M80 0V240M120 0V240M160 0V240M200 0V240"/>
+  </g>
+  <circle cx="120" cy="92" r="34" stroke="#00B8D9" stroke-width="2" fill="#14243A"/>
+  <path d="M56 204C56 168.654 84.654 140 120 140C155.346 140 184 168.654 184 204" stroke="#00B8D9" stroke-width="2" fill="#14243A"/>
+  <rect x="14" y="14" width="212" height="212" stroke="#00B8D9" stroke-opacity="0.25" stroke-width="1"/>
+  <text x="120" y="220" text-anchor="middle" fill="#E8F0F7" fill-opacity="0.6" font-family="monospace" font-size="10">PHOTO PLACEHOLDER</text>
+</svg>

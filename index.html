@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KINEMATICA | Robotics &amp; Engineering Team</title>
+  <meta
+    name="description"
+    content="KINEMATICA is an interdisciplinary student engineering and robotics team. Engineering Motion. Building Intelligence."
+  />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0B1220" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KINEMATICA | Robotics &amp; Engineering Team" />
+  <meta
+    property="og:description"
+    content="An interdisciplinary engineering team exploring the intersection of robotics, intelligent systems, software, and mechanical innovation."
+  />
+  <meta property="og:site_name" content="KINEMATICA Robotics" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Typography: Space Grotesk & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- NAVIGATION BAR -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="KINEMATICA Home">
+        <img
+          src="assets/images/logo/kinematica-mark.svg"
+          alt="KINEMATICA geometric mark"
+          width="34"
+          height="34"
+          class="brand-mark"
+        />
+        <span class="brand-wordmark">KINEMATICA</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#team" class="nav-link">Team</a></li>
+          <li><a href="#expertise" class="nav-link">Expertise</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#robot-3d" class="nav-link">3D Robot</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link nav-link--cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- B. HERO SECTION -->
+    <section id="home" class="hero section">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="event-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>INTERDISCIPLINARY ROBOTICS &amp; ENGINEERING COLLECTIVE</span>
+          </div>
+
+          <h1 class="hero-title">KINEMATICA</h1>
+          <p class="hero-philosophy">Engineering Motion. Building Intelligence.</p>
+          <p class="hero-description">
+            An interdisciplinary engineering team exploring the intersection of robotics,
+            intelligent systems, software, and mechanical innovation.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#team" class="btn btn-primary">Discover Our Team</a>
+            <a href="#robot-3d" class="btn btn-secondary">Inspect 3D Robot</a>
+          </div>
+
+          <div class="hero-disciplines" aria-label="Core engineering disciplines">
+            <span>Robotics</span>
+            <span>Artificial Intelligence</span>
+            <span>Embedded Systems</span>
+            <span>Mechanical Design</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="schematic-frame">
+            <div class="schematic-header">
+              <span class="mono-label">SYS.KINEMATICA // AUTONOMOUS_PLATFORM</span>
+              <span class="mono-tag">PORTFOLIO</span>
+            </div>
+            <!-- Engineered robotic kinematics SVG visual -->
+            <svg class="hero-svg" viewBox="0 0 480 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g stroke="#14243A" stroke-width="1">
+                <circle cx="240" cy="210" r="170" />
+                <circle cx="240" cy="210" r="125" stroke-dasharray="4 6" />
+                <circle cx="240" cy="210" r="80" />
+                <path d="M40 210H440M240 20V400" />
+              </g>
+              <circle
+                cx="240"
+                cy="210"
+                r="148"
+                stroke="#00B8D9"
+                stroke-opacity="0.35"
+                stroke-width="1.5"
+                stroke-dasharray="42 18 10 18"
+                class="svg-rotate-slow"
+              />
+              <rect x="165" y="145" width="150" height="130" rx="4" fill="#14243A" fill-opacity="0.7" stroke="#00B8D9" stroke-width="2" />
+              <rect x="185" y="165" width="110" height="90" stroke="#E8F0F7" stroke-opacity="0.35" stroke-dasharray="3 3" />
+              <rect x="145" y="160" width="20" height="36" fill="#0B1220" stroke="#E8F0F7" stroke-width="1.5" />
+              <rect x="145" y="224" width="20" height="36" fill="#0B1220" stroke="#E8F0F7" stroke-width="1.5" />
+              <rect x="315" y="160" width="20" height="36" fill="#0B1220" stroke="#E8F0F7" stroke-width="1.5" />
+              <rect x="315" y="224" width="20" height="36" fill="#0B1220" stroke="#E8F0F7" stroke-width="1.5" />
+              <circle cx="240" cy="210" r="18" fill="#0B1220" stroke="#00B8D9" stroke-width="2" />
+              <circle cx="240" cy="210" r="5" fill="#00B8D9" class="svg-pulse" />
+              <path d="M240 145V92L292 62" stroke="#FFFFFF" stroke-width="2" />
+              <circle cx="240" cy="92" r="4" fill="#00B8D9" />
+              <circle cx="292" cy="62" r="4" fill="#FFFFFF" />
+              <path d="M36 52V36H52M428 36H444V52M36 368V384H52M428 384H444V368" stroke="#00B8D9" stroke-opacity="0.6" stroke-width="1.5" />
+            </svg>
+            <div class="schematic-footer">
+              <span class="mono-label">MODE: RESEARCH &amp; PROTOTYPING</span>
+              <span class="mono-label">KINEMATICA LAB</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. ABOUT US -->
+    <section id="about" class="section section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 // ABOUT US</span>
+          <h2 class="section-title">Who We Are</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p class="lead-paragraph">
+              KINEMATICA brings together students with diverse technical backgrounds and a shared
+              passion for engineering, robotics, and innovation. Our team combines software
+              development, artificial intelligence, electronics, embedded systems, and mechanical
+              engineering to explore and develop intelligent robotic solutions.
+            </p>
+
+            <div class="affiliation-box affiliation-box--with-logo">
+              <div class="university-logo-badge">
+                <img
+                  src="assets/images/logo/esi-sba-logo.png"
+                  alt="École Supérieure en Informatique (ESI-SBA) Sidi-Bel-Abbès logo"
+                  width="72"
+                  height="72"
+                  loading="lazy"
+                />
+              </div>
+              <div>
+                <span class="mono-label">INSTITUTIONAL AFFILIATION</span>
+                <p id="about-institution">École Supérieure en Informatique (ESI-SBA) — Sidi-Bel-Abbès, Algeria</p>
+              </div>
+            </div>
+
+            <div class="pillars-grid">
+              <article class="pillar-card">
+                <h3>Team Mission</h3>
+                <p>
+                  To design, build, and validate reliable autonomous robotic systems through
+                  rigorous engineering methodology and cross-disciplinary collaboration.
+                </p>
+              </article>
+
+              <article class="pillar-card">
+                <h3>Team Vision</h3>
+                <p>
+                  To establish a student-led robotics engineering collective advancing applied
+                  skills in autonomy, embedded control, and mechanical design.
+                </p>
+              </article>
+
+              <article class="pillar-card pillar-card--full">
+                <h3>Engineering Philosophy</h3>
+                <p>
+                  "Engineering Motion. Building Intelligence." — Every mechanical structure,
+                  circuit board, and line of code is treated as part of one cohesive system
+                  prioritizing precision, maintainability, and real-world reliability.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div class="about-visual reveal">
+            <figure class="technical-figure">
+              <img
+                src="assets/images/gallery/lab-placeholder.svg"
+                alt="Placeholder system architecture diagram for KINEMATICA robotics laboratory"
+                loading="lazy"
+              />
+              <figcaption>
+                System Architecture Overview &bull; Placeholder until team/laboratory photograph is supplied.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. OUR TEAM -->
+    <section id="team" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 // OUR TEAM</span>
+          <h2 class="section-title">The People Behind the Engineering</h2>
+          <p class="section-subtitle">
+            Interdisciplinary engineering students from ESI-SBA collaborating across software,
+            machine learning, electronics, and mechanical systems.
+          </p>
+        </div>
+
+        <div class="team-grid" id="team-grid">
+          <!-- Rendered dynamically from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- E. ENGINEERING EXPERTISE -->
+    <section id="expertise" class="section section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 // ENGINEERING EXPERTISE</span>
+          <h2 class="section-title">Our Technical Expertise</h2>
+          <p class="section-subtitle">
+            Core engineering domains and target capability areas across the KINEMATICA team.
+          </p>
+        </div>
+
+        <div class="expertise-grid" id="expertise-grid">
+          <!-- Rendered dynamically from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- F. PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 // PROJECTS</span>
+          <h2 class="section-title">Engineering in Action</h2>
+          <p class="section-subtitle">
+            Active robotics development and supporting engineering initiatives. Additional projects
+            can be added directly in <code>js/data.js</code>.
+          </p>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Rendered dynamically from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- G. INTERACTIVE 3D ROBOT MODEL (CAPTURE THE FLAG) -->
+    <section id="robot-3d" class="section section--event">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 // 3D ROBOT ARCHITECTURE</span>
+          <h2 class="section-title">Capture-the-Flag Autonomous Robot (3D)</h2>
+          <p class="section-subtitle">
+            Interactive 3D concept model of our Capture-the-Flag robot platform. Drag to orbit,
+            scroll to zoom, or test the front flag-capture gripper mechanism.
+          </p>
+        </div>
+
+        <div class="robot3d-layout">
+          <div class="robot3d-stage reveal">
+            <div class="robot3d-toolbar">
+              <div class="robot3d-controls-group">
+                <button type="button" class="filter-btn" data-3d-view="iso">Iso View</button>
+                <button type="button" class="filter-btn" data-3d-view="front">Front Gripper</button>
+                <button type="button" class="filter-btn" data-3d-view="top">Top View</button>
+              </div>
+              <div class="robot3d-controls-group">
+                <button type="button" class="filter-btn active" id="btn-3d-rotate">Auto-Rotate</button>
+                <button type="button" class="filter-btn" id="btn-3d-gripper">Capture / Release Flag</button>
+                <button type="button" class="filter-btn" id="btn-3d-reset">Reset Arena</button>
+              </div>
+            </div>
+
+            <div class="robot3d-viewport" id="robot-3d-viewport" aria-label="Interactive 3D Capture the Flag Robot">
+              <div class="robot3d-hud" aria-hidden="true">
+                <span class="mono-label" id="robot-3d-status">FLAG: ON STAND // DRIVE TO FLAG &amp; CAPTURE</span>
+              </div>
+              <div class="robot3d-dpad" aria-label="Robot drive controls">
+                <button type="button" class="dpad-btn dpad-up" data-drive="forward" aria-label="Drive forward">&#9650;</button>
+                <button type="button" class="dpad-btn dpad-left" data-drive="left" aria-label="Turn left">&#9664;</button>
+                <button type="button" class="dpad-btn dpad-down" data-drive="backward" aria-label="Drive backward">&#9660;</button>
+                <button type="button" class="dpad-btn dpad-right" data-drive="right" aria-label="Turn right">&#9654;</button>
+              </div>
+              <div class="robot3d-fallback" id="robot-3d-fallback">
+                <img src="assets/images/projects/robot-placeholder.svg" alt="Capture the Flag robot schematic fallback" />
+                <p>3D WebGL viewer requires an active internet connection for Three.js.</p>
+              </div>
+            </div>
+
+            <div class="robot3d-statusbar">
+              <span class="mono-label">DRAG: ORBIT 360° &bull; WASD / ARROWS: DRIVE &bull; SPACE: CAPTURE FLAG</span>
+              <span class="mono-label">MODEL: CTF_ROVER_V1</span>
+            </div>
+          </div>
+
+          <div class="robot3d-specs reveal" id="robot-subsystems">
+            <!-- Rendered dynamically from js/data.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. GALLERY -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 // GALLERY</span>
+          <h2 class="section-title">Inside Our Engineering World</h2>
+          <p class="section-subtitle">
+            Visual documentation of robotics development, CAD, electronics, software, and testing.
+            Placeholder schematics are shown until team photographs are added.
+          </p>
+        </div>
+
+        <div class="gallery-filters" role="group" aria-label="Filter gallery by category" id="gallery-filters">
+          <!-- Rendered dynamically from js/data.js -->
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <!-- Rendered dynamically from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- I. CONTACT -->
+    <section id="contact" class="section section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">07 // CONTACT</span>
+          <h2 class="section-title">Let's Build the Future Together</h2>
+          <p class="section-subtitle">
+            Get in touch with KINEMATICA for academic collaboration, engineering partnerships, or
+            technical inquiries.
+          </p>
+        </div>
+
+        <div class="contact-grid" id="contact-grid">
+          <!-- Rendered dynamically from js/data.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- J. FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <img
+            src="assets/images/logo/kinematica-mark.svg"
+            alt="KINEMATICA Logo"
+            width="28"
+            height="28"
+          />
+          <span class="brand-wordmark">KINEMATICA</span>
+        </a>
+        <p class="footer-desc">
+          Interdisciplinary student engineering and robotics team. Engineering Motion. Building
+          Intelligence.
+        </p>
+        <p class="footer-event">Robotics &amp; Autonomous Systems Portfolio</p>
+      </div>
+
+      <div class="footer-nav">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#expertise">Expertise</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#robot-3d">3D Robot</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> KINEMATICA Robotics Team. All rights reserved.</p>
+      <p class="mono-label">STATIC BUILD // GITHUB PAGES READY</p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <button
+        type="button"
+        class="lightbox-close"
+        aria-label="Close image preview"
+        data-lightbox-close
+      >
+        &times;
+      </button>
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-caption">
+        <span class="mono-label" id="lightbox-category"></span>
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="js/robot3d.js"></script>
+</body>
+</html>
